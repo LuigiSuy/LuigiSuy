@@ -27,7 +27,7 @@ Un desarrollador en formación con un enfoque fuerte en la lógica algorítmica,
 
 ### 🚀 Proyectos Destacados
 - ⚙️ **[GoScript](https://github.com/LuigiSuy/OLC1_Proyecto2_202104727.git):** Intérprete full-stack con diseño de compilador backend (manejo de scopes, Structs, AST) integrado con un IDE web personalizado (CodeMirror).
-- 🌱 **[EcoSort]([PROXIMAMENTE]):** Sistema IoT end-to-end integrando hardware (Arduino/Raspberry Pi), MQTT, Python, MongoDB y un dashboard web responsivo para telemetría con Grafana.
+- 🛒 **[IPC2 Market Online](https://github.com/LuigiSuy/eCommerce-API-Python.git):** Plataforma web eCommerce y API REST estructurada en arquitectura cliente-servidor. Implementación de backend (Flask) para endpoints HTTP y frontend interactivo (Django). Incluye procesamiento masivo XML a JSON, autenticación, carrito de compras y panel de estadísticas.
 
 ### 📫 Conecta conmigo
 - 📧 Correo: luigianderson.kw@gmail.com
